@@ -3,6 +3,9 @@ import csv
 import time
 import torch
 import random
+import wandb
+import datetime
+import socket
 import numpy as np
 import torch.nn as nn
 import torch.optim as optim
@@ -169,7 +172,7 @@ def train(config):
     writer.close()
 
 if __name__ == "__main__":
-    config = {
+    Config = {
         "SEED": 1,
         "lr": 2e-3,
         "ckpt_interval": 10,
@@ -183,14 +186,24 @@ if __name__ == "__main__":
         "shuffle": True,
         "log_interval": 10,
         "save_band_loss": False,
-        "data_path_train": '',
-        "data_path_val": '',
+        "data_path_train": './dataset/GF2/train_gf2.h5',
+        "data_path_val": './dataset/GF2/valid_gf2.h5',
         "tensorboard_log_dir": 'tf-logs',
         "loss_dir": "loss_data",
         "model_weights_dir": "weights",
-        "model_resume_path": None,
-        "model": "BWNET_LGPNet",
-        "device": "cuda",
+        "model_resume_path": "./weights/gf2/BWNET_LAGConv/model_epoch_20.pth",
+        "model": "BWNET_LAGConv",
+        "device": "cuda:2",
     }
-    
-    train(config)
+    run_dir = os.path.join("runs", datetime.datetime.now().strftime("%Y%m%d-%H%M%S"))
+    os.makedirs(run_dir, exist_ok=True)
+    wandb.init(config=Config,
+               project="adwm-test",
+               entity="tszharry-xi-an-jiaotong-university-",
+               notes=socket.gethostname(),
+               name="GF2-BWNET_LAGConv",
+               dir="run_dir",
+               job_type="training",
+               mode = "offline",
+               reinit=True)
+    train(Config)

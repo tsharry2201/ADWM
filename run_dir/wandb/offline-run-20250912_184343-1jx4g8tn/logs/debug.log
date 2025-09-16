@@ -1,0 +1,23 @@
+2025-09-12 18:43:43,239 INFO    MainThread:1019680 [wandb_setup.py:_flush():81] Current SDK version is 0.21.4
+2025-09-12 18:43:43,239 INFO    MainThread:1019680 [wandb_setup.py:_flush():81] Configure stats pid to 1019680
+2025-09-12 18:43:43,239 INFO    MainThread:1019680 [wandb_setup.py:_flush():81] Loading settings from /home/zelilin/.config/wandb/settings
+2025-09-12 18:43:43,239 INFO    MainThread:1019680 [wandb_setup.py:_flush():81] Loading settings from /data2/user/zelilin/ADWM/wandb/settings
+2025-09-12 18:43:43,239 INFO    MainThread:1019680 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-09-12 18:43:43,239 INFO    MainThread:1019680 [wandb_init.py:setup_run_log_directory():686] Logging user logs to run_dir/wandb/offline-run-20250912_184343-1jx4g8tn/logs/debug.log
+2025-09-12 18:43:43,239 INFO    MainThread:1019680 [wandb_init.py:setup_run_log_directory():687] Logging internal logs to run_dir/wandb/offline-run-20250912_184343-1jx4g8tn/logs/debug-internal.log
+2025-09-12 18:43:43,240 INFO    MainThread:1019680 [wandb_init.py:init():813] calling init triggers
+2025-09-12 18:43:43,240 INFO    MainThread:1019680 [wandb_init.py:init():818] wandb.init called with sweep_config: {}
+config: {'SEED': 1, 'lr': 0.002, 'ckpt_interval': 10, 'epochs': 500, 'start_epoch': 0, 'batch_size': 64, 'step_size': 150, 'num_workers_train': 16, 'num_workers_val': 16, 'pin_memory': True, 'shuffle': True, 'log_interval': 10, 'save_band_loss': False, 'data_path_train': './dataset/QB/train_qb.h5', 'data_path_val': './dataset/QB/valid_qb.h5', 'tensorboard_log_dir': 'tf-logs', 'loss_dir': 'loss_data', 'model_weights_dir': 'weights', 'model_resume_path': None, 'model': 'BWNET_LAGConv', 'device': 'cuda:1', '_wandb': {}}
+2025-09-12 18:43:43,240 INFO    MainThread:1019680 [wandb_init.py:init():854] starting backend
+2025-09-12 18:43:43,465 INFO    MainThread:1019680 [wandb_init.py:init():857] sending inform_init request
+2025-09-12 18:43:43,498 INFO    MainThread:1019680 [wandb_init.py:init():865] backend started and connected
+2025-09-12 18:43:43,501 INFO    MainThread:1019680 [wandb_init.py:init():936] updated telemetry
+2025-09-12 18:43:43,527 INFO    MainThread:1019680 [wandb_init.py:init():960] communicating run to backend with 90.0 second timeout
+2025-09-12 18:43:43,781 INFO    MainThread:1019680 [wandb_init.py:init():1011] starting run threads in backend
+2025-09-12 18:43:43,870 INFO    MainThread:1019680 [wandb_run.py:_console_start():2506] atexit reg
+2025-09-12 18:43:43,870 INFO    MainThread:1019680 [wandb_run.py:_redirect():2354] redirect: wrap_raw
+2025-09-12 18:43:43,870 INFO    MainThread:1019680 [wandb_run.py:_redirect():2423] Wrapping output streams.
+2025-09-12 18:43:43,870 INFO    MainThread:1019680 [wandb_run.py:_redirect():2446] Redirects installed.
+2025-09-12 18:43:43,872 INFO    MainThread:1019680 [wandb_init.py:init():1049] run started, returning control to user process
+2025-09-13 05:54:39,736 INFO    wandb-AsyncioManager-main:1019680 [service_client.py:_forward_responses():84] Reached EOF.
+2025-09-13 05:54:39,736 INFO    wandb-AsyncioManager-main:1019680 [mailbox.py:close():137] Closing mailbox, abandoning 0 handles.

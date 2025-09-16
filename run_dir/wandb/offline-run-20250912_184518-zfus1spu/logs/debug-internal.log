@@ -1,0 +1,12 @@
+{"time":"2025-09-12T18:45:18.335177627+08:00","level":"INFO","msg":"stream: starting","core version":"0.21.4"}
+{"time":"2025-09-12T18:45:18.596272103+08:00","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
+{"time":"2025-09-12T18:45:18.596457363+08:00","level":"INFO","msg":"stream: created new stream","id":"zfus1spu"}
+{"time":"2025-09-12T18:45:18.596482353+08:00","level":"INFO","msg":"stream: started","id":"zfus1spu"}
+{"time":"2025-09-12T18:45:18.596509323+08:00","level":"INFO","msg":"writer: started","stream_id":"zfus1spu"}
+{"time":"2025-09-12T18:45:18.596528863+08:00","level":"INFO","msg":"sender: started","stream_id":"zfus1spu"}
+{"time":"2025-09-12T18:45:18.596577663+08:00","level":"INFO","msg":"handler: started","stream_id":"zfus1spu"}
+{"time":"2025-09-12T18:45:18.597220454+08:00","level":"WARN","msg":"runupserter: server does not expand metric globs but the x_server_side_expand_glob_metrics setting is set; ignoring"}
+{"time":"2025-09-13T07:41:44.769620514+08:00","level":"INFO","msg":"stream: closing","id":"zfus1spu"}
+{"time":"2025-09-13T07:41:44.770020535+08:00","level":"INFO","msg":"handler: closed","stream_id":"zfus1spu"}
+{"time":"2025-09-13T07:41:44.770167126+08:00","level":"INFO","msg":"sender: closed","stream_id":"zfus1spu"}
+{"time":"2025-09-13T07:41:44.770188215+08:00","level":"INFO","msg":"stream: closed","id":"zfus1spu"}
